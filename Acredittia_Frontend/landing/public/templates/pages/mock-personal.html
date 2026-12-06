@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>mock-personal — ACREDITTIA (template revisión)</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../css/01-tokens-base.css">
+  <link rel="stylesheet" href="../css/02-landing-v1.css">
+  <link rel="stylesheet" href="../css/07-landing-redesign.css">
+  <link rel="stylesheet" href="../css/08-mockups.css">
+  <link rel="stylesheet" href="../css/09-mobile.css">
+</head>
+<body>
+    <div id="mock-personal" class="mock-screen">
+      <div class="browser-frame">
+        <div class="browser-chrome">
+          <div class="browser-dots"><span></span><span></span><span></span></div>
+          <div class="browser-url">🔒 acredittia.cl · Personal · 48 trabajadores</div>
+        </div>
+        <div class="mock-app" style="background:#F8FAFC">
+          <div class="mock-sidebar" style="background:#0F172A;border-right:1px solid #1E3A5F;gap:2px;padding:14px 10px">
+            <div class="mock-logo" style="padding-bottom:14px;border-bottom:1px solid #F1F5F9;margin-bottom:10px"><svg style="width:15px;height:13px" viewBox="0 0 100 92"><path d="M50 6 L92 80 L66 80 L50 42 L34 80 L8 80 Z" fill="#3D62F5"/></svg> <span>ACREDIT<span style="color:#38BDF8;margin-left:-.08em">TIA</span></span></div>
+            <div style="display:flex;align-items:center;gap:6px;padding:6px 8px;border-radius:8px;background:rgba(255,255,255,.04);border:1px solid #1E3A5F;margin-bottom:8px">
+              <div style="width:22px;height:22px;border-radius:50%;background:linear-gradient(135deg,#3D62F5,#6B8FFF);display:grid;place-items:center;font-size:.6rem;font-weight:700;color:#fff;flex-shrink:0">T</div>
+              <div style="font-size:.65rem;font-weight:600;color:#F1F5F9">Tiex SpA</div>
+            </div>
+            <div class="mock-nav-item">🏠 Inicio</div>
+            <div data-i18n="nav.contratos" class="mock-nav-item">📋 Contratos</div>
+            <div data-i18n="nav.faenas" class="mock-nav-item">🏔️ Faenas</div>
+            <div data-i18n="nav.personal" class="mock-nav-item active" style="background:rgba(61,98,245,.2);color:#fff">👥 Personal</div>
+            <div data-i18n="nav.equipos" class="mock-nav-item">🚛 Equipos / Vehículos</div>
+            <div data-i18n="nav.requisitos" class="mock-nav-item">📑 Requisitos</div>
+            <div data-i18n="nav.reportes" class="mock-nav-item">📊 Reportes</div>
+            <div data-i18n="nav.alertas" class="mock-nav-item">🔔 Alertas <span style="margin-left:auto;background:#EF4444;color:#fff;font-size:.55rem;padding:1px 5px;border-radius:8px">7</span></div>
+            <div data-i18n="nav.calendario" class="mock-nav-item">📅 Calendario</div>
+            <div data-i18n="nav.integraciones" class="mock-nav-item">🔌 Integraciones</div>
+          </div>
+          <div class="mock-main" style="background:#F8FAFC;padding:16px">
+            <div style="display:flex;justify-content:space-between;align-items:flex-start;margin-bottom:12px">
+              <div><div style="font-size:.82rem;font-weight:800;color:#0F172A;margin-bottom:2px">Personal</div><div style="font-size:.6rem;color:#64748B">Gestiona y supervisa a todo el personal acreditado de tu empresa en sus diferentes faenas.</div></div>
+              <div style="display:flex;gap:6px;flex-shrink:0">
+                <span style="font-size:.56rem;font-weight:700;color:#64748B;background:#fff;border:1px solid #E2E8F0;padding:6px 10px;border-radius:7px;white-space:nowrap">↓ Exportar</span>
+                <span style="font-size:.56rem;font-weight:700;color:#fff;background:#3D62F5;padding:6px 10px;border-radius:7px;white-space:nowrap">+ Agregar personal</span>
+              </div>
+            </div>
+            <div style="display:grid;grid-template-columns:repeat(5,1fr);gap:7px;margin-bottom:10px">
+              <div style="background:#fff;border:1px solid #E2E8F0;border-radius:10px;padding:9px;display:flex;align-items:center;gap:7px">
+                <div style="width:30px;height:30px;border-radius:8px;background:rgba(61,98,245,.15);display:grid;place-items:center;font-size:.75rem;flex-shrink:0">👥</div>
+                <div><div style="font-size:.5rem;color:#64748B">Total personal</div><div style="font-size:.95rem;font-weight:900;color:#0F172A">48</div></div>
+              </div>
+              <div style="background:#fff;border:1px solid #E2E8F0;border-radius:10px;padding:9px;display:flex;align-items:center;gap:7px">
+                <div style="width:30px;height:30px;border-radius:8px;background:rgba(16,185,129,.15);display:grid;place-items:center;font-size:.75rem;flex-shrink:0">✅</div>
+                <div><div style="font-size:.5rem;color:#64748B">Acreditados</div><div style="font-size:.95rem;font-weight:900;color:#10B981">36<span style="font-size:.5rem;color:#64748B;font-weight:600"> (75%)</span></div></div>
+              </div>
+              <div style="background:#fff;border:1px solid #E2E8F0;border-radius:10px;padding:9px;display:flex;align-items:center;gap:7px">
+                <div style="width:30px;height:30px;border-radius:8px;background:rgba(245,158,11,.15);display:grid;place-items:center;font-size:.75rem;flex-shrink:0">⏳</div>
+                <div><div style="font-size:.5rem;color:#64748B">Por vencer (30 días)</div><div style="font-size:.95rem;font-weight:900;color:#F59E0B">8<span style="font-size:.5rem;color:#64748B;font-weight:600"> (17%)</span></div></div>
+              </div>
+              <div style="background:#fff;border:1px solid #E2E8F0;border-radius:10px;padding:9px;display:flex;align-items:center;gap:7px">
+                <div style="width:30px;height:30px;border-radius:8px;background:rgba(239,68,68,.15);display:grid;place-items:center;font-size:.75rem;flex-shrink:0">❌</div>
+                <div><div style="font-size:.5rem;color:#64748B">Vencidos</div><div style="font-size:.95rem;font-weight:900;color:#EF4444">3<span style="font-size:.5rem;color:#64748B;font-weight:600"> (6%)</span></div></div>
+              </div>
+              <div style="background:#fff;border:1px solid #E2E8F0;border-radius:10px;padding:9px;display:flex;align-items:center;gap:7px">
+                <div style="width:30px;height:30px;border-radius:8px;background:rgba(148,163,184,.15);display:grid;place-items:center;font-size:.75rem;flex-shrink:0">📋</div>
+                <div><div style="font-size:.5rem;color:#64748B">Sin asignar a faena</div><div style="font-size:.95rem;font-weight:900;color:#0F172A">1<span style="font-size:.5rem;color:#64748B;font-weight:600"> (2%)</span></div></div>
+              </div>
+            </div>
+            <div style="display:flex;gap:7px;margin-bottom:9px;align-items:center">
+              <div style="flex:1;max-width:220px;padding:6px 10px;border-radius:8px;background:#fff;border:1px solid #E2E8F0;color:#64748B;font-size:.56rem">🔍 Buscar por nombre, RUT o cargo...</div>
+              <span style="font-size:.54rem;color:#94A3B8;background:#fff;border:1px solid #E2E8F0;padding:6px 9px;border-radius:8px">Estado: Todos</span>
+              <span style="font-size:.54rem;color:#94A3B8;background:#fff;border:1px solid #E2E8F0;padding:6px 9px;border-radius:8px">Faena: Todas</span>
+              <span style="font-size:.54rem;color:#94A3B8;background:#fff;border:1px solid #E2E8F0;padding:6px 9px;border-radius:8px">Cargo: Todos</span>
+            </div>
+            <div style="background:#fff;border-radius:10px;overflow:hidden">
+              <table style="width:100%;border-collapse:collapse">
+                <thead><tr style="background:#fafafa">
+                  <th style="text-align:left;font-size:.5rem;color:#64748B;font-weight:700;padding:6px 8px;border-bottom:1px solid #E2E8F0;text-transform:uppercase">Trabajador</th>
+                  <th style="text-align:left;font-size:.5rem;color:#64748B;font-weight:700;padding:6px 8px;border-bottom:1px solid #E2E8F0;text-transform:uppercase">Cargo</th>
+                  <th style="text-align:left;font-size:.5rem;color:#64748B;font-weight:700;padding:6px 8px;border-bottom:1px solid #E2E8F0;text-transform:uppercase">Faena</th>
+                  <th style="text-align:left;font-size:.5rem;color:#64748B;font-weight:700;padding:6px 8px;border-bottom:1px solid #E2E8F0;text-transform:uppercase">Estado</th>
+                  <th style="text-align:left;font-size:.5rem;color:#64748B;font-weight:700;padding:6px 8px;border-bottom:1px solid #E2E8F0;text-transform:uppercase">Vencim. próximo</th>
+                  <th style="text-align:left;font-size:.5rem;color:#64748B;font-weight:700;padding:6px 8px;border-bottom:1px solid #E2E8F0;text-transform:uppercase">Certificaciones</th>
+                  <th style="text-align:left;font-size:.5rem;color:#64748B;font-weight:700;padding:6px 8px;border-bottom:1px solid #E2E8F0;text-transform:uppercase"></th>
+                </tr></thead>
+                <tbody>
+                  <tr style="border-bottom:1px solid #F1F5F9">
+                    <td style="padding:5px 8px"><div style="display:flex;align-items:center;gap:6px"><div style="width:20px;height:20px;border-radius:50%;background:#3D62F5;color:#fff;font-size:.46rem;font-weight:800;display:grid;place-items:center;flex-shrink:0">GM</div><div><div style="font-size:.58rem;color:#1e293b;font-weight:700">González Mario</div><div style="font-size:.48rem;color:#94A3B8">12.345.678-9</div></div></div></td>
+                    <td style="padding:5px 8px;font-size:.55rem;color:#475569">Operador Mina</td>
+                    <td style="padding:5px 8px;font-size:.53rem;color:#475569">Los Pelambres</td>
+                    <td style="padding:5px 8px"><span style="background:#dcfce7;color:#166534;font-size:.48rem;font-weight:700;padding:2px 6px;border-radius:6px">Acreditado</span></td>
+                    <td style="padding:5px 8px;font-size:.53rem;color:#475569">14 ago 2026<div style="color:#94A3B8;font-size:.46rem">en 57 días</div></td>
+                    <td style="padding:5px 8px"><span style="background:#EEF2FF;color:#3D62F5;font-size:.46rem;font-weight:600;padding:2px 5px;border-radius:5px;margin-right:2px">Exam. Altura</span><span style="background:#EEF2FF;color:#3D62F5;font-size:.46rem;font-weight:600;padding:2px 5px;border-radius:5px">Inducción OAS</span></td>
+                    <td style="padding:5px 8px;color:#94A3B8;font-size:.6rem">⋮</td>
+                  </tr>
+                  <tr style="border-bottom:1px solid #F1F5F9">
+                    <td style="padding:5px 8px"><div style="display:flex;align-items:center;gap:6px"><div style="width:20px;height:20px;border-radius:50%;background:#10B981;color:#fff;font-size:.46rem;font-weight:800;display:grid;place-items:center;flex-shrink:0">RJ</div><div><div style="font-size:.58rem;color:#1e293b;font-weight:700">Ruiz José</div><div style="font-size:.48rem;color:#94A3B8">9.876.543-2</div></div></div></td>
+                    <td style="padding:5px 8px;font-size:.55rem;color:#475569">Supervisor</td>
+                    <td style="padding:5px 8px;font-size:.53rem;color:#475569">Los Pelambres</td>
+                    <td style="padding:5px 8px"><span style="background:#fef3c7;color:#92400e;font-size:.48rem;font-weight:700;padding:2px 6px;border-radius:6px">Por vencer</span></td>
+                    <td style="padding:5px 8px;font-size:.53rem;color:#475569">30 jun 2026<div style="color:#D97706;font-size:.46rem">en 12 días</div></td>
+                    <td style="padding:5px 8px"><span style="background:#EEF2FF;color:#3D62F5;font-size:.46rem;font-weight:600;padding:2px 5px;border-radius:5px">Lic. Conducir A4</span></td>
+                    <td style="padding:5px 8px;color:#94A3B8;font-size:.6rem">⋮</td>
+                  </tr>
+                  <tr style="border-bottom:1px solid #F1F5F9">
+                    <td style="padding:5px 8px"><div style="display:flex;align-items:center;gap:6px"><div style="width:20px;height:20px;border-radius:50%;background:#F59E0B;color:#fff;font-size:.46rem;font-weight:800;display:grid;place-items:center;flex-shrink:0">MR</div><div><div style="font-size:.58rem;color:#1e293b;font-weight:700">Mora Rodrigo</div><div style="font-size:.48rem;color:#94A3B8">15.222.333-4</div></div></div></td>
+                    <td style="padding:5px 8px;font-size:.55rem;color:#475569">Conductor</td>
+                    <td style="padding:5px 8px;font-size:.53rem;color:#475569">El Teniente</td>
+                    <td style="padding:5px 8px"><span style="background:#fef3c7;color:#92400e;font-size:.48rem;font-weight:700;padding:2px 6px;border-radius:6px">Por vencer</span></td>
+                    <td style="padding:5px 8px;font-size:.53rem;color:#475569">25 jun 2026<div style="color:#D97706;font-size:.46rem">en 7 días</div></td>
+                    <td style="padding:5px 8px"><span style="background:#EEF2FF;color:#3D62F5;font-size:.46rem;font-weight:600;padding:2px 5px;border-radius:5px">Psicosensotéc.</span></td>
+                    <td style="padding:5px 8px;color:#94A3B8;font-size:.6rem">⋮</td>
+                  </tr>
+                  <tr style="border-bottom:1px solid #F1F5F9">
+                    <td style="padding:5px 8px"><div style="display:flex;align-items:center;gap:6px"><div style="width:20px;height:20px;border-radius:50%;background:#EC4899;color:#fff;font-size:.46rem;font-weight:800;display:grid;place-items:center;flex-shrink:0">VC</div><div><div style="font-size:.58rem;color:#1e293b;font-weight:700">Vega Carla</div><div style="font-size:.48rem;color:#94A3B8">17.654.321-0</div></div></div></td>
+                    <td style="padding:5px 8px;font-size:.55rem;color:#475569">Administrativa</td>
+                    <td style="padding:5px 8px;font-size:.53rem;color:#475569">Centinela</td>
+                    <td style="padding:5px 8px"><span style="background:#dcfce7;color:#166534;font-size:.48rem;font-weight:700;padding:2px 6px;border-radius:6px">Acreditado</span></td>
+                    <td style="padding:5px 8px;font-size:.53rem;color:#475569">10 nov 2026<div style="color:#94A3B8;font-size:.46rem">en 144 días</div></td>
+                    <td style="padding:5px 8px"><span style="background:#EEF2FF;color:#3D62F5;font-size:.46rem;font-weight:600;padding:2px 5px;border-radius:5px;margin-right:2px">Inducción SSO</span><span style="background:#EEF2FF;color:#3D62F5;font-size:.46rem;font-weight:600;padding:2px 5px;border-radius:5px">ODI</span></td>
+                    <td style="padding:5px 8px;color:#94A3B8;font-size:.6rem">⋮</td>
+                  </tr>
+                  <tr style="border-bottom:1px solid #F1F5F9">
+                    <td style="padding:5px 8px"><div style="display:flex;align-items:center;gap:6px"><div style="width:20px;height:20px;border-radius:50%;background:#EF4444;color:#fff;font-size:.46rem;font-weight:800;display:grid;place-items:center;flex-shrink:0">SP</div><div><div style="font-size:.58rem;color:#1e293b;font-weight:700">Soto Patricio</div><div style="font-size:.48rem;color:#94A3B8">13.111.222-5</div></div></div></td>
+                    <td style="padding:5px 8px;font-size:.55rem;color:#475569">Operador Equipo</td>
+                    <td style="padding:5px 8px;font-size:.53rem;color:#475569">Candelaria</td>
+                    <td style="padding:5px 8px"><span style="background:#fee2e2;color:#b91c1c;font-size:.48rem;font-weight:700;padding:2px 6px;border-radius:6px">Vencido</span></td>
+                    <td style="padding:5px 8px;font-size:.53rem;color:#475569">14 jun 2026<div style="color:#DC2626;font-size:.46rem">hace 4 días</div></td>
+                    <td style="padding:5px 8px;color:#94A3B8;font-size:.46rem">—</td>
+                    <td style="padding:5px 8px;color:#94A3B8;font-size:.6rem">⋮</td>
+                  </tr>
+                  <tr style="border-bottom:1px solid #F1F5F9">
+                    <td style="padding:5px 8px"><div style="display:flex;align-items:center;gap:6px"><div style="width:20px;height:20px;border-radius:50%;background:#8B5CF6;color:#fff;font-size:.46rem;font-weight:800;display:grid;place-items:center;flex-shrink:0">PA</div><div><div style="font-size:.58rem;color:#1e293b;font-weight:700">Pérez Ana</div><div style="font-size:.48rem;color:#94A3B8">16.789.123-6</div></div></div></td>
+                    <td style="padding:5px 8px;font-size:.55rem;color:#475569">Mecánico</td>
+                    <td style="padding:5px 8px;font-size:.53rem;color:#475569">Zaldívar</td>
+                    <td style="padding:5px 8px"><span style="background:#fef3c7;color:#92400e;font-size:.48rem;font-weight:700;padding:2px 6px;border-radius:6px">Por vencer</span></td>
+                    <td style="padding:5px 8px;font-size:.53rem;color:#475569">8 jul 2026<div style="color:#D97706;font-size:.46rem">en 20 días</div></td>
+                    <td style="padding:5px 8px"><span style="background:#EEF2FF;color:#3D62F5;font-size:.46rem;font-weight:600;padding:2px 5px;border-radius:5px">Altura Física</span></td>
+                    <td style="padding:5px 8px;color:#94A3B8;font-size:.6rem">⋮</td>
+                  </tr>
+                  <tr style="border-bottom:1px solid #F1F5F9">
+                    <td style="padding:5px 8px"><div style="display:flex;align-items:center;gap:6px"><div style="width:20px;height:20px;border-radius:50%;background:#0EA5E9;color:#fff;font-size:.46rem;font-weight:800;display:grid;place-items:center;flex-shrink:0">FL</div><div><div style="font-size:.58rem;color:#1e293b;font-weight:700">Fernández Luis</div><div style="font-size:.48rem;color:#94A3B8">14.456.789-3</div></div></div></td>
+                    <td style="padding:5px 8px;font-size:.55rem;color:#475569">Operador Mina</td>
+                    <td style="padding:5px 8px;font-size:.53rem;color:#475569">Andina</td>
+                    <td style="padding:5px 8px"><span style="background:#dcfce7;color:#166534;font-size:.48rem;font-weight:700;padding:2px 6px;border-radius:6px">Acreditado</span></td>
+                    <td style="padding:5px 8px;font-size:.53rem;color:#475569">5 sep 2026<div style="color:#94A3B8;font-size:.46rem">en 78 días</div></td>
+                    <td style="padding:5px 8px"><span style="background:#EEF2FF;color:#3D62F5;font-size:.46rem;font-weight:600;padding:2px 5px;border-radius:5px">Esp. Confinados</span></td>
+                    <td style="padding:5px 8px;color:#94A3B8;font-size:.6rem">⋮</td>
+                  </tr>
+                  <tr style="border-bottom:1px solid #F1F5F9">
+                    <td style="padding:5px 8px"><div style="display:flex;align-items:center;gap:6px"><div style="width:20px;height:20px;border-radius:50%;background:#14B8A6;color:#fff;font-size:.46rem;font-weight:800;display:grid;place-items:center;flex-shrink:0">CD</div><div><div style="font-size:.58rem;color:#1e293b;font-weight:700">Castro Daniela</div><div style="font-size:.48rem;color:#94A3B8">18.234.567-8</div></div></div></td>
+                    <td style="padding:5px 8px;font-size:.55rem;color:#475569">Geóloga</td>
+                    <td style="padding:5px 8px;font-size:.53rem;color:#475569">Caserones</td>
+                    <td style="padding:5px 8px"><span style="background:#dcfce7;color:#166534;font-size:.48rem;font-weight:700;padding:2px 6px;border-radius:6px">Acreditado</span></td>
+                    <td style="padding:5px 8px;font-size:.53rem;color:#475569">22 oct 2026<div style="color:#94A3B8;font-size:.46rem">en 125 días</div></td>
+                    <td style="padding:5px 8px"><span style="background:#EEF2FF;color:#3D62F5;font-size:.46rem;font-weight:600;padding:2px 5px;border-radius:5px">Inducción Faena</span></td>
+                    <td style="padding:5px 8px;color:#94A3B8;font-size:.6rem">⋮</td>
+                  </tr>
+                  <tr style="border-bottom:1px solid #F1F5F9">
+                    <td style="padding:5px 8px"><div style="display:flex;align-items:center;gap:6px"><div style="width:20px;height:20px;border-radius:50%;background:#EF4444;color:#fff;font-size:.46rem;font-weight:800;display:grid;place-items:center;flex-shrink:0">MC</div><div><div style="font-size:.58rem;color:#1e293b;font-weight:700">Muñoz Cristian</div><div style="font-size:.48rem;color:#94A3B8">11.987.654-1</div></div></div></td>
+                    <td style="padding:5px 8px;font-size:.55rem;color:#475569">Operador Equipo</td>
+                    <td style="padding:5px 8px;font-size:.53rem;color:#475569">Antucoya</td>
+                    <td style="padding:5px 8px"><span style="background:#fee2e2;color:#b91c1c;font-size:.48rem;font-weight:700;padding:2px 6px;border-radius:6px">Vencido</span></td>
+                    <td style="padding:5px 8px;font-size:.53rem;color:#475569">17 jun 2026<div style="color:#DC2626;font-size:.46rem">hace 1 día</div></td>
+                    <td style="padding:5px 8px;color:#94A3B8;font-size:.46rem">—</td>
+                    <td style="padding:5px 8px;color:#94A3B8;font-size:.6rem">⋮</td>
+                  </tr>
+                  <tr>
+                    <td style="padding:5px 8px"><div style="display:flex;align-items:center;gap:6px"><div style="width:20px;height:20px;border-radius:50%;background:#6366F1;color:#fff;font-size:.46rem;font-weight:800;display:grid;place-items:center;flex-shrink:0">RV</div><div><div style="font-size:.58rem;color:#1e293b;font-weight:700">Rojas Valentina</div><div style="font-size:.48rem;color:#94A3B8">19.345.678-2</div></div></div></td>
+                    <td style="padding:5px 8px;font-size:.55rem;color:#475569">Téc. Eléctrico</td>
+                    <td style="padding:5px 8px;font-size:.53rem;color:#475569">P. Eólico Antof. I</td>
+                    <td style="padding:5px 8px"><span style="background:#dcfce7;color:#166534;font-size:.48rem;font-weight:700;padding:2px 6px;border-radius:6px">Acreditado</span></td>
+                    <td style="padding:5px 8px;font-size:.53rem;color:#475569">18 dic 2026<div style="color:#94A3B8;font-size:.46rem">en 182 días</div></td>
+                    <td style="padding:5px 8px"><span style="background:#EEF2FF;color:#3D62F5;font-size:.46rem;font-weight:600;padding:2px 5px;border-radius:5px;margin-right:2px">Trab. Altura</span><span style="background:#EEF2FF;color:#3D62F5;font-size:.46rem;font-weight:600;padding:2px 5px;border-radius:5px">NR-10</span></td>
+                    <td style="padding:5px 8px;color:#94A3B8;font-size:.6rem">⋮</td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+            <div style="padding:8px 9px;display:flex;justify-content:space-between;font-size:.5rem;color:#64748B;background:#fff;border-radius:0 0 10px 10px;margin-top:-1px">
+              <span>Mostrando 1 a 10 de 48 trabajadores</span><span style="color:#3D62F5;font-weight:600">10 por página</span>
+            </div>
+          </div>
+          <div class="mock-ai-guide">
+            <div class="mock-ai-bubble"><div data-i18n="dash.sofianame" class="nm"><span class="dot"></span>Sofía · Asistente IA</div><div class="tx"><b>8 trabajadores</b> tienen certificaciones por vencer pronto. ¿Les avisamos?</div></div>
+            <div class="mock-ai-avatar"><svg viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg"><circle cx="50" cy="50" r="50" fill="#FDE9D2"/><path d="M14 102 C14 78 28 61 50 61 C72 61 86 78 86 102 Z" fill="#2448E0"/><path d="M35 95 L50 79 L65 95" stroke="#ffffff" stroke-width="5" fill="none" stroke-linecap="round" stroke-linejoin="round" opacity=".9"/><path d="M30 40 C30 57 34 69 50 69 C66 69 70 57 70 40 C70 25 61 19 50 19 C39 19 30 25 30 40 Z" fill="#F2C49B"/><path d="M27 36 C24 47 26 58 33 64" stroke="#3B2415" stroke-width="8" fill="none" stroke-linecap="round"/><path d="M73 36 C76 47 74 58 67 64" stroke="#3B2415" stroke-width="8" fill="none" stroke-linecap="round"/><circle cx="41" cy="43" r="2.6" fill="#2A1A10"/><circle cx="59" cy="43" r="2.6" fill="#2A1A10"/><path d="M41 54 Q50 60 59 54" stroke="#9a5236" stroke-width="2.4" fill="none" stroke-linecap="round"/><path d="M21 30 C21 11 79 11 79 30 L79 24 C79 9 21 9 21 24 Z" fill="#f2cda0"/><rect x="19" y="26" width="62" height="6" rx="3" fill="#e0b27c"/></svg></div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- SCREEN: Equipos / Vehículos -->
+
+
+</body>
+</html>

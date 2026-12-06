@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Detalle sujeto — ACREDITTIA (template revisión)</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../css/01-tokens-base.css">
+  <link rel="stylesheet" href="../css/03-app-legacy.css">
+  <link rel="stylesheet" href="../css/04-app-shell.css">
+  <link rel="stylesheet" href="../css/05-login.css">
+  <link rel="stylesheet" href="../css/06-admin.css">
+  <link rel="stylesheet" href="../css/09-mobile.css">
+</head>
+<body>
+
+<div style="padding:14px 20px;background:#EEF2FF;border-bottom:1px solid #C7D2FE;font-family:system-ui,sans-serif">
+  <strong>Revisión — Detalle sujeto</strong>
+  <p style="margin:6px 0 0;color:#475569;font-size:.88rem">
+    Markup de la vista en <code>js/views/detalle.js</code> (template strings).
+    Shell en <code>partials/app-shell.html</code>. CSS completo de respaldo: <code>css/00-all.css</code>.
+  </p>
+</div>
+<div id="app" class="hidden">
+  <aside class="side">
+    <!-- Logo + subtitle -->
+    <div class="slogo">
+      <svg class="mark" viewBox="0 0 100 92" xmlns="http://www.w3.org/2000/svg"><defs><linearGradient id="cop1b" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#e3ad74"/><stop offset=".5" stop-color="#c98a4b"/><stop offset="1" stop-color="#8f5223"/></linearGradient><linearGradient id="cop2b" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f2cda0"/><stop offset="1" stop-color="#b06a30"/></linearGradient></defs><path d="M50 6 L92 80 L66 80 L50 42 L34 80 L8 80 Z" fill="url(#cop1b)"/><path d="M50 6 L66 36 L50 44 Z" fill="url(#cop2b)"/><path d="M50 6 L92 80 L80 80 L50 24 Z" fill="#6e3e18" opacity=".22"/></svg>
+      <div><span class="wm">ACREDIT<span class="cyan">TIA</span></span><span class="wmsub">Plataforma de Acreditación</span></div>
+    </div>
+    <!-- User info -->
+    <div class="suser">
+      <div class="su-av" id="su-av">A</div>
+      <div class="su-info">
+        <b id="su-name">Cargando...</b>
+        <small id="su-role">Administrador</small>
+      </div>
+    </div>
+    <!-- Company selector -->
+    <div class="orgsw" title="Cambiar de empresa" onclick="toast('Cambiar de empresa — demo')"><span class="orgic">⛏️</span><span class="orgnm" id="dyn-orgname">Mi empresa</span><span class="chev">⌄</span></div>
+    <!-- Navigation -->
+    <nav class="snav" id="snav">
+      <a class="snavi" data-s="dashboard" title="Inicio" onclick="navTo('dashboard')"><span class="ico">🏠</span>Inicio</a>
+      <a class="snavi" data-s="contratos" title="Contratos" onclick="navTo('contratos')"><span class="ico">📋</span>Contratos</a>
+      <a class="snavi" data-s="mandantes" title="Mandantes" onclick="navTo('mandantes')"><span class="ico">🏢</span>Mandantes</a>
+      <a class="snavi" data-s="personas" title="Personal" onclick="navTo('personas')"><span class="ico">👥</span>Personal</a>
+      <a class="snavi" data-s="equipos_global" title="Equipos / Vehículos" onclick="navTo('equipos_global')"><span class="ico">🚛</span>Equipos / Vehículos</a>
+      <a class="snavi" data-s="cargos" title="Cargos" onclick="navTo('cargos')"><span class="ico">🪪</span>Cargos</a>
+      <a class="snavi" data-s="requisitos" title="Requisitos" onclick="navTo('requisitos')"><span class="ico">📑</span>Requisitos</a>
+      <a class="snavi" data-s="plantillas" title="Plantillas" onclick="navTo('plantillas')"><span class="ico">📐</span>Plantillas</a>
+      <a class="snavi" data-s="reportes" title="Reportes" onclick="navTo('reportes')"><span class="ico">📊</span>Reportes</a>
+      <a class="snavi" data-s="alertas" title="Alertas" onclick="navTo('alertas')"><span class="ico">🔔</span>Alertas<span class="nbadge" id="navAlert"></span></a>
+      <a class="snavi" data-s="calendario" title="Calendario" onclick="navTo('calendario')"><span class="ico">📅</span>Calendario</a>
+      <a class="snavi" data-s="integraciones" title="Integraciones" onclick="navTo('integraciones')"><span class="ico">🔌</span>Integraciones</a>
+    </nav>
+    <!-- Bottom -->
+    <div class="sbottom">
+      <a class="snavi" data-s="config" title="Configuración" onclick="navTo('config')"><span class="ico">⚙️</span>Configuración</a>
+      <a class="snavi" title="Ayuda" onclick="toast('Centro de ayuda — próximamente')"><span class="ico">❓</span>Ayuda</a>
+      <a class="snavi snavi-logout" title="Cerrar sesión" onclick="doLogout()"><span class="ico">🚪</span>Cerrar sesión</a>
+    </div>
+  </aside>
+  <main class="main">
+    <header class="apphead">
+      <button class="mob-menu-btn" onclick="toggleMobSidebar()">☰</button>
+      <div class="hleft"><h1 class="pagetitle" id="hgreet">Inicio</h1><p class="pagesub" id="hsub"></p></div>
+      <div class="hright">
+        <button class="hico-btn" onclick="toast('Centro de ayuda — próximamente')">?</button>
+        <button class="bell" onclick="navTo('alertas')">🔔<span class="bdot"></span></button>
+        <div class="uchip">
+          <div class="uav" id="dyn-uav">A</div>
+          <div class="uinfo"><b id="dyn-uname">Cargando...</b><small id="dyn-uemail"></small></div>
+          <span class="chev">⌄</span>
+        </div>
+      </div>
+    </header>
+    <div class="crumbs" id="crumbs"></div>
+    <div class="content" id="view"></div>
+  </main>
+
+  <!-- BOTTOM NAV (mobile) -->
+  <div class="app-bottom-nav" id="appBottomNav">
+    <div class="abn-items">
+      <button class="abn-item active" id="abn-dashboard" onclick="navTo('dashboard');setAbn('dashboard')">
+        <span class="abn-ico">🏠</span>Inicio
+      </button>
+      <button class="abn-item" id="abn-contratos" onclick="navTo('contratos');setAbn('contratos')">
+        <span class="abn-ico">📋</span>Contratos
+      </button>
+      <button class="abn-item" id="abn-personas" onclick="navTo('personas');setAbn('personas')">
+        <span class="abn-ico">👥</span>Personal
+      </button>
+      <button class="abn-item" id="abn-equipos_global" onclick="navTo('equipos_global');setAbn('equipos_global')">
+        <span class="abn-ico">🚛</span>Equipos
+      </button>
+      <button class="abn-item" id="abn-alertas" onclick="navTo('alertas');setAbn('alertas')">
+        <span class="abn-ico">🔔</span>Alertas<span class="abn-badge" id="abn-alert-count" style="display:none">!</span>
+      </button>
+    </div>
+  </div>
+  <div class="mob-overlay" id="mobOverlay" onclick="closeMobSidebar()"></div>
+</div>
+
+<div id="modalroot"></div>
+<div class="toast" id="toast"></div>
+
+
+  <script src="../js/views/detalle.js"></script>
+</body>
+</html>
