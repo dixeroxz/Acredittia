@@ -1,0 +1,40 @@
+<div id="login-screen" class="hidden">
+  <div class="lcard">
+    <div class="llogo">
+      <svg style="width:26px;height:24px" viewBox="0 0 100 92" xmlns="http://www.w3.org/2000/svg"><path d="M50 6 L92 80 L66 80 L50 42 L34 80 L8 80 Z" fill="#3D62F5"/></svg>
+      <span class="lwm">ACREDIT<span class="lcyan">TIA</span></span>
+    </div>
+    <p class="lsub">IA + Minería · Plataforma de Acreditación</p>
+
+    <div class="ltab">
+      <button id="tab-login" class="on" onclick="switchTab('login')">Ingresar</button>
+      <button id="tab-register" onclick="switchTab('register')">Registrar empresa</button>
+    </div>
+
+    <!-- LOGIN FORM -->
+    <div id="lform-login" class="lform active">
+      <input id="l-email" class="linput" type="email" placeholder="Correo electrónico" autocomplete="email">
+      <input id="l-pass" class="linput" type="password" placeholder="Contraseña" autocomplete="current-password" onkeydown="if(event.key==='Enter')doLogin()">
+      <button class="lbtn" onclick="doLogin()" id="l-btn">Ingresar a la plataforma →</button>
+      <p class="lerr" id="l-err"></p>
+      <div class="ldemo">
+        <p>¿Quieres probar la plataforma? Solicita tu acceso demo.</p>
+      </div>
+    </div>
+
+    <!-- REGISTER FORM -->
+    <div id="lform-register" class="lform">
+      <input id="r-empresa" class="linput" type="text" placeholder="Nombre de la empresa">
+      <input id="r-rut" class="linput" type="text" placeholder="RUT empresa (ej: 76.543.210-9)">
+      <input id="r-email" class="linput" type="email" placeholder="Correo de contacto">
+      <input id="r-pass" class="linput" type="password" placeholder="Contraseña (mínimo 6 caracteres)">
+      <input id="r-pass2" class="linput" type="password" placeholder="Confirmar contraseña" onkeydown="if(event.key==='Enter')doRegister()">
+      <button class="lbtn" onclick="doRegister()" id="r-btn">Crear cuenta y comenzar →</button>
+      <p class="lerr" id="r-err"></p>
+    </div>
+
+    <span class="lback" onclick="backToLanding()">← Volver al inicio</span>
+  </div>
+</div>
+
+<!-- ================= LANDING ================= -->

@@ -1,0 +1,21 @@
+  :root{
+    /* Navy + Vivid Blue (estilo PPT) */
+    --azul:#0F172A;        /* navy dark */
+    --azul2:#1E293B;       /* navy medium */
+    --cyan:#3D62F5;        /* vivid blue */
+    --cyan-d:#2448E0;      /* blue dark */
+    --naranja:#F59E0B;     /* amber warning */
+    --naranja-d:#D97706;   /* amber dark */
+    --cobre-soft:#EEF2FF;  /* blue tint bg */
+    --verde:#10B981; --rojo:#EF4444; --gris:#64748B;
+    --bg:#F1F5F9; --card:#FFFFFF; --linea:#E2E8F0; --txt:#0F172A;
+    --display:'Space Grotesk',system-ui,sans-serif;
+    --body:'Inter',system-ui,-apple-system,sans-serif;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  body{font-family:var(--body);background:var(--bg);color:var(--txt);line-height:1.55;-webkit-font-smoothing:antialiased}
+  h1,h2,h3,h4,.logo,.pagetitle,.kpi b,.stat b{font-family:var(--display);letter-spacing:-.01em}
+  button{font-family:inherit;cursor:pointer;border:none}
+  a{color:inherit;text-decoration:none}
+  .hidden{display:none!important}
+

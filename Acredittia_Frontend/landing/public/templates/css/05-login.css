@@ -1,0 +1,26 @@
+  /* ===== LOGIN SCREEN ===== */
+  #login-screen{position:fixed;inset:0;background:#080E1C;display:flex;align-items:center;justify-content:center;z-index:2000;padding:20px}
+  .lcard{background:#0F172A;border:1px solid #1E3A5F;border-radius:24px;padding:48px 44px;width:100%;max-width:440px;box-shadow:0 24px 80px rgba(0,0,0,.6)}
+  .llogo{display:flex;align-items:center;gap:10px;margin-bottom:6px}
+  .llogo .lwm{font-family:var(--display);font-weight:700;letter-spacing:.14em;font-size:1.25rem;color:#fff}
+  .llogo .lcyan{color:var(--cyan);margin-left:-.14em}
+  .lsub{color:#64748B;font-size:.88rem;margin-bottom:32px}
+  .ltab{display:flex;background:#080E1C;border-radius:12px;padding:4px;margin-bottom:28px}
+  .ltab button{flex:1;padding:9px;border:none;border-radius:9px;font-weight:600;font-size:.88rem;cursor:pointer;transition:.15s;background:transparent;color:#64748B}
+  .ltab button.on{background:var(--cyan);color:#fff}
+  .linput{width:100%;padding:13px 16px;background:#080E1C;border:1px solid #1E3A5F;border-radius:11px;color:#F1F5F9;font-size:.95rem;font-family:inherit;outline:none;margin-bottom:13px;box-sizing:border-box}
+  .linput:focus{border-color:var(--cyan)}
+  .linput::placeholder{color:#334155}
+  .lbtn{width:100%;padding:14px;background:var(--cyan);color:#fff;border:none;border-radius:11px;font-size:1rem;font-weight:700;cursor:pointer;margin-top:4px;transition:.15s;font-family:inherit}
+  .lbtn:hover{background:var(--cyan-d)}
+  .lbtn:disabled{opacity:.5;cursor:not-allowed}
+  .lerr{color:#EF4444;font-size:.82rem;margin-top:10px;text-align:center;min-height:20px}
+  .lback{display:block;text-align:center;margin-top:22px;color:#475569;font-size:.84rem;cursor:pointer}
+  .lback:hover{color:#94A3B8}
+  .ldemo{background:#1E293B;border:1px solid #1E3A5F;border-radius:11px;padding:14px;margin-top:20px}
+  .ldemo p{color:#64748B;font-size:.75rem;font-weight:600;letter-spacing:.08em;text-transform:uppercase;margin-bottom:8px}
+  .ldemo .dcred{display:flex;justify-content:space-between;align-items:center;padding:6px 0;border-bottom:1px solid #1E3A5F;font-size:.82rem}
+  .ldemo .dcred:last-child{border-bottom:none}
+  .ldemo .dcred b{color:#94A3B8}.ldemo .dcred span{color:#475569}
+  .lform{display:none}.lform.active{display:block}
+
